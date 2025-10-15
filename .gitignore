@@ -1,0 +1,25 @@
+# Ignore out folder
+out/
+build/
+
+# Ignore .vs folder
+.vs/
+.vscode/
+
+# Ignore _deps folder
+_deps/
+
+asm/macos/hello
+asm/macos/hello.o
+
+asm/x86_64/hello
+asm/x86_64/hello.o
+
+asm/windows/hello.exe
+asm/windows/hello.o
+
+asm/output
+asm/output.exe
+asm/output.o
+
+CMakeUserPresets.json
